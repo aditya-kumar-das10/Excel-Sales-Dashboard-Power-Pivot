@@ -18,6 +18,8 @@ An interactive sales dashboard built in Excel to track sales, profit, and orders
 
 ![Dashboard 7](dashboard7.png)
 
+![Dashboard 8](dashboard8.png)
+
 ## Features
 - Interactive slicers for Region, Category, and Year build on 600 sales records
 - DAX measures in power pivot
