@@ -19,7 +19,8 @@ An interactive sales dashboard built in Excel to track sales, profit, and orders
 ![Dashboard 7](dashboard7.png)
 
 ## Features
-- Interactive slicers for Region, Category, and Year
+- Interactive slicers for Region, Category, and Year build on 600 sales records
+- DAX measures in power pivot
 - KPI cards for Total Sales, Total Profit, and Total Orders
 - Sales trend over time
 - Category-wise and region-wise breakdown
@@ -32,7 +33,8 @@ An interactive sales dashboard built in Excel to track sales, profit, and orders
 - Power Pivot
 - Slicers
 - VBA Macros
-
+- DAX
+- Formulas
 ## How to Use
 1. Download `Sales Analytics.xlsm`
 2. Open it in Microsoft Excel
